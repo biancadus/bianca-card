@@ -1,0 +1,75 @@
+/* Container principal */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+/* Card */
+.card {
+  display: flex;
+  flex-direction: column; /* itens de cima pra baixo */
+  align-items: center;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 300px;
+  padding-top: 200px; /* espaço para a imagem circular */
+  position: relative; /* necessário para posicionar a imagem */
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Imagem circular */
+.card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%; /* deixa a imagem circular */
+  border: 5px solid #fff; /* opcional: borda branca */
+  position: absolute;
+  top: 20px; /* metade da altura para centralizar */
+}
+
+/* Conteúdo do card */
+.card-content {
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card-content h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.card-content p {
+  font-size: 1rem;
+  color: #666;
+}
+
+/* Botão do card */
+.card-content button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #720294;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.card-content button:hover {
+  background-color: #9500b3;
+}
